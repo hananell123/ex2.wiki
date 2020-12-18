@@ -13,12 +13,6 @@ The graph is built on the HASHMAP structure that stores and retrieves each verte
 
 5. edge_size - count the number of edges. 
 
-**geoLocation**
-implement of geo_location 
-represent location by 3 cordinate (x,y,z).
-This class has constructore that get 3 cordinate, getters for al the cordinate and distance mathod that get another geo location and clculate the distance between them
-
-
 
 **graph methods**
 The graph methodes enable to create remove and change the graph by;
