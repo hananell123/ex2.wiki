@@ -1,0 +1,8 @@
+**shortest path dis**- The function finds the shortest PATH in the directed weighted graph (if there is one ), performs this by going over the graph with dijecstra algorithem and checking the distance of each vertex from the source vertex to finding the target vertex, return the distance.
+for this algorithem we create an inner class NodeForPath. the distance of the path is Double and there is no double vaieble in NodeData.
+NodeForPath contains NodeDate and Double w that save the distance from the src node, the inner class are implement "Comperable" becouse we want to change "comperTo" that it compere by the w(weight) in the algorithem praiority queue.
+the algorithem use priority queue 'hich ensures finding the shortest path in the shortest time.
+the main idea is - the algorithem start from the given src node and start calculate the distance to each node untill it get the dest node. every node that the algorithem get if his current distance (that get from diffrent neighber) bigger than the last node distance + the weight of the edge between them its inisialize the new distance (becaous its shorter). in the and of the algorithem the distance of the dest node is the shortest distance between them.
+return -1 if there is no vailed path.
+
+**Shortest path** - Same as the previous function but in addition to the distance it also keeps in the data structure (HashMap of <node_key,parent_key>)  for each vertex who its parent and thus at the end of the algorithm it is possible to get the shortest path.
