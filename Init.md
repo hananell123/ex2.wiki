@@ -1,1 +1,0 @@
-**INIT** - builds a GRAPH ALGO that contains the data (shallow) of the given graph, so that we can run the algorithms it is necessary to perform the INIT operation first.
