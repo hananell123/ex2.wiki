@@ -16,10 +16,18 @@
 
 
 ## Game
+   * [Game explenation](https://github.com/hananell123/ex2/wiki/Game-explenation)
    * Start of the game
+       * [General](https://github.com/hananell123/ex2/wiki/General)
+       * [Log in](https://github.com/hananell123/ex2/wiki/Log-in)
+       * [Agents](https://github.com/hananell123/ex2/wiki/CL_Agent)
+       * [Insacts](https://github.com/hananell123/ex2/wiki/CL_Pokemon)
+       * [Game-initialize](https://github.com/hananell123/ex2/wiki/Game-initialize)
 
 
    * GamePlay
+       * [Game-progress](https://github.com/hananell123/ex2/wiki/Game-progress)
+       
     
 
        
