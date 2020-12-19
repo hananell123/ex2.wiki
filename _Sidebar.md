@@ -20,6 +20,7 @@
    * Start of the game
        * [General](https://github.com/hananell123/ex2/wiki/General)
        * [Log in](https://github.com/hananell123/ex2/wiki/Log-in)
+       * [Structore and variable](https://github.com/hananell123/ex2/wiki/Structore-and-variable)
        * [Agents](https://github.com/hananell123/ex2/wiki/CL_Agent)
        * [Insacts](https://github.com/hananell123/ex2/wiki/CL_Pokemon)
        * [Game-initialize](https://github.com/hananell123/ex2/wiki/Game-initialize)
