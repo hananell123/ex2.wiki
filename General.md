@@ -1,0 +1,1 @@
+The challenge at this point was to be able to schedule the agents to choose the best routes in order to get a lot of points but on the other hand also save Move operations. To this end, we used several functions and data structures that will allow us to extract information efficiently during the game
