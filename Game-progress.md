@@ -1,0 +1,1 @@
+This stage is the main stage in the game where we will schedule the sleeping times of the threads, set a follow-up target for each agent according to the nearest insect or catch an insect if its current location is the vertex of the insect's source
