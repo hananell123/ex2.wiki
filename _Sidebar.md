@@ -15,7 +15,7 @@
         * [Shortest path dis/shortest path](https://github.com/hananell123/ex2/wiki/shortest-path-dis-shortest-path)
 
 
-## Game
+## Game logic
    * [Game explenation](https://github.com/hananell123/ex2/wiki/Game-explenation)
    * Start of the game
        * [General](https://github.com/hananell123/ex2/wiki/General)
@@ -28,6 +28,9 @@
 
    * GamePlay
        * [Game-progress](https://github.com/hananell123/ex2/wiki/Game-progress)
+
+## Game graphics
+
        
     
 
