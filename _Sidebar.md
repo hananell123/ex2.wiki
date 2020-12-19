@@ -16,6 +16,10 @@
 
 
 ## Game
+   * Start of the game
+
+
+   * GamePlay
     
 
        
