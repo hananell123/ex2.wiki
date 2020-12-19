@@ -1,7 +1,7 @@
 **IsConnected**- A function that checks whether the graph is linked or not (there is a path from every vertecs to the others). 
 this implement is simple, first part is to run bfs algorithem from random vertex (for the example lest call him "origin node") and count every vertex. in the end of this part if the counter != the number of nodes in the graph so return false. if the counter = number of nodes it continu to the second part.
 
-
+![](https://github.com/hananell123/images/blob/main/first.gif)
 
 
 
