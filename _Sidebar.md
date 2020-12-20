@@ -28,6 +28,7 @@
 
    * GamePlay
        * [Game-progress](https://github.com/hananell123/ex2/wiki/Game-progress)
+       * [Score board](https://github.com/hananell123/ex2/wiki/Score-Board)
 
 ## Game graphics
    *[MyFrame](https://github.com/hananell123/ex2/wiki/MyFrame)
