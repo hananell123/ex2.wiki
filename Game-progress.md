@@ -18,3 +18,4 @@ The function updates all relevant variables (SrcList, GoingToEat, Ect ').
 
 
 
+![](https://github.com/hananell123/ex2/blob/master/src/gameClient/Graphic/screen.jpg)
