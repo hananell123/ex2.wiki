@@ -1,0 +1,1 @@
+![](https://github.com/hananell123/ex2/blob/master/src/gameClient/Graphic/score.jpeg)
