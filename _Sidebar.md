@@ -1,4 +1,4 @@
-[ _**Home**_ ](https://github.com/hananell123/ex2.wiki.git)
+[ _**Home**_ ](https://github.com/hananell123/ex2/wiki)
 
 
 ## Directed Wighted graph
